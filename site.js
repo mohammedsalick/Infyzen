@@ -46,6 +46,11 @@
     });
   }
 
+  if (/\/index\.html$/i.test(window.location.pathname)) {
+    var cleanPath = window.location.pathname.replace(/\/index\.html$/i, "/");
+    window.history.replaceState(null, "", cleanPath + window.location.search + window.location.hash);
+  }
+
   var parts = window.location.pathname.split("/").filter(Boolean);
   var page = (parts.length ? parts[parts.length - 1] : "index").toLowerCase();
   document.querySelectorAll("[data-page]").forEach(function (link) {
