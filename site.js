@@ -46,7 +46,8 @@
     });
   }
 
-  var page = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
+  var parts = window.location.pathname.split("/").filter(Boolean);
+  var page = (parts.length ? parts[parts.length - 1] : "index").toLowerCase();
   document.querySelectorAll("[data-page]").forEach(function (link) {
     if (link.getAttribute("data-page") === page) {
       link.classList.add("is-active");
