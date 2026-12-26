@@ -19,6 +19,36 @@
   }
 
   if (menuBtn && mobileNav) {
+    /* Enhance mobile drawer structure across all pages */
+    var rawLinks = Array.prototype.slice.call(mobileNav.querySelectorAll("a"));
+    var labelEl = mobileNav.querySelector(".label");
+    if (rawLinks.length && !mobileNav.querySelector(".mobile-nav__links")) {
+      var topWrap = document.createElement("div");
+      if (labelEl) topWrap.appendChild(labelEl);
+      var linksWrap = document.createElement("div");
+      linksWrap.className = "mobile-nav__links";
+      var currentPath = window.location.pathname.replace(/\/index\.html$/i, "/");
+      rawLinks.forEach(function (a) {
+        var href = a.getAttribute("href");
+        if (href === currentPath) a.classList.add("is-active");
+        linksWrap.appendChild(a);
+      });
+      topWrap.appendChild(linksWrap);
+
+      var foot = document.createElement("div");
+      foot.className = "mobile-nav__footer";
+      foot.innerHTML =
+        '<a class="btn btn--light" href="/contact/">Start a project <span class="arrow" aria-hidden="true">↗</span></a>' +
+        '<div class="mobile-nav__meta">' +
+        '<a href="mailto:infyzen.in@gmail.com">infyzen.in@gmail.com</a>' +
+        '<a href="tel:+919845381450">+91 98453 81450</a>' +
+        "</div>";
+
+      mobileNav.innerHTML = "";
+      mobileNav.appendChild(topWrap);
+      mobileNav.appendChild(foot);
+    }
+
     menuBtn.addEventListener("click", function () {
       setMenu(menuBtn.getAttribute("aria-expanded") !== "true");
     });
