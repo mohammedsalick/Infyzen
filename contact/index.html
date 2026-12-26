@@ -35,9 +35,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
     <script src="/site.js" defer></script>
 
     <script type="application/ld+json">
@@ -126,80 +129,94 @@
     </nav>
 
     <main id="main">
-        <div class="wrap">
-            <nav class="breadcrumb" aria-label="Breadcrumb">
-                <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact</span>
-            </nav>
-        </div>
 
-        <section class="hero" aria-labelledby="page-title">
+        <section class="page-hero" aria-labelledby="page-title">
             <div class="wrap">
-                <div class="hero-meta label">
-                    <span>04 / Connect</span>
-                    <span>Get in touch</span>
-                    <span class="label--accent">Mon to Sat, 9:00 to 18:00 IST</span>
-                </div>
-                <div class="hero-grid">
-                    <div>
-                        <h1 id="page-title">Tell us what you're <span class="italic">building</span>.</h1>
-                        <p class="hero-lede">A clear brief is the best starting point. Send a few lines about your idea and
-                            we will come back with honest questions, a direction and a realistic next step.</p>
-                    </div>
-                    <div class="hero-panel reveal" role="img" aria-label="Infyzen studio mark on a dark grid">
-                        <div class="hero-panel__grid" aria-hidden="true"></div>
-                        <div class="hero-panel__block" aria-hidden="true"></div>
-                        <img src="/Infyzen-Wht.png" alt="" width="1024" height="1024">
-                        <span class="hero-panel__tag hero-panel__tag--tl">Fig. 04, Contact</span>
-                        <span class="hero-panel__tag hero-panel__tag--br">Let's talk ↗</span>
-                    </div>
+                <span class="pill-badge"><span class="pill-dot" aria-hidden="true"></span> Mon – Sat · 9:00 AM to 6:00 PM IST</span>
+                <h1 id="page-title">Tell us what you're <span class="text-gradient">building.</span></h1>
+                <p class="hero-lede">A clear brief is the best starting point. Send a few lines about your idea and we will come back with honest questions, a direction, and a realistic next step.</p>
+                <div class="hero-actions">
+                    <a class="btn btn--light" href="#contact-form">Start an enquiry <span class="arrow" aria-hidden="true">↓</span></a>
+                    <a class="btn btn--glass" href="tel:+919845381450">Call +91 98453 81450</a>
                 </div>
             </div>
         </section>
 
-        <section class="section section--line" aria-labelledby="contact-title">
+        <section class="section section--soft" aria-labelledby="contact-title">
             <div class="wrap">
-                <div class="section-head">
-                    <div class="section-head__meta">
-                        <span class="section-no">01</span>
-                        <span class="label label--accent">Say hello</span>
-                        <span class="label">Direct lines</span>
-                    </div>
-                    <div class="reveal">
+                <div class="section-header" data-reveal>
+                    <div>
+                        <span class="eyebrow">Get in touch</span>
                         <h2 id="contact-title">Reach us directly.</h2>
-                        <p>Prefer a conversation? Call or email, we would rather hear the idea in your own words.</p>
+                    </div>
+                    <div class="section-header__right">
+                        <p>Prefer a quick conversation? Call, email, or fill out the project form—we reply to every serious enquiry within two working days.</p>
                     </div>
                 </div>
 
                 <div class="contact-grid">
-                    <div class="reveal">
-                        <div class="contact-list">
-                            <div class="contact-item"><span class="contact-item__label label">Contact</span><span>Mohammed Aarif M A</span></div>
-                            <div class="contact-item"><span class="contact-item__label label">Email</span><a href="mailto:infyzen.in@gmail.com">infyzen.in@gmail.com</a></div>
-                            <div class="contact-item"><span class="contact-item__label label">Phone</span><a href="tel:+919845381450">+91 98453 81450</a></div>
-                            <div class="contact-item"><span class="contact-item__label label">Studio</span><span>Pernambut, Tamil Nadu 635810, India</span></div>
-                            <div class="contact-item"><span class="contact-item__label label">Hours</span><span>Monday to Saturday, 9:00 AM to 6:00 PM IST</span></div>
-                            <div class="contact-item"><span class="contact-item__label label">Services</span><a href="/services/">Web, mobile, design &amp; IT support →</a></div>
+                    <div class="contact-cards" data-reveal>
+                        <div class="contact-card">
+                            <span class="eyebrow">Email</span>
+                            <h3><a href="mailto:infyzen.in@gmail.com">infyzen.in@gmail.com</a></h3>
+                            <p>Best for project briefs, proposals, and detailed enquiries.</p>
+                        </div>
+                        <div class="contact-card">
+                            <span class="eyebrow">Phone &amp; WhatsApp</span>
+                            <h3><a href="tel:+919845381450">+91 98453 81450</a></h3>
+                            <p>Speak directly with Mohammed Aarif M A, Mon–Sat, 9 AM – 6 PM IST.</p>
+                        </div>
+                        <div class="contact-card">
+                            <span class="eyebrow">Studio Location</span>
+                            <h3>Pernambut, Tamil Nadu</h3>
+                            <p>635810, India · Working with clients locally and worldwide.</p>
                         </div>
                     </div>
 
-                    <div class="reveal">
-                        <form class="contact-list" id="contact-form" aria-label="Project enquiry form">
-                            <div class="contact-item"><span class="contact-item__label label">01 / Project enquiry</span><span>Send us the essentials. We reply to every serious enquiry.</span></div>
-                            <div class="form-grid" style="padding-top:1.5rem">
-                                <div class="field"><label class="label" for="name">Your name *</label><input id="name" name="name" type="text" autocomplete="name" required></div>
-                                <div class="field"><label class="label" for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-                                <div class="field"><label class="label" for="company">Company / organisation</label><input id="company" name="company" type="text" autocomplete="organization"></div>
-                                <div class="field"><label class="label" for="service">Interested in</label><select id="service" name="service"><option>Web development</option><option>Mobile app</option><option>UI / UX design</option><option>IT support &amp; cloud</option><option>Something else</option></select></div>
-                                <div class="field field--full"><label class="label" for="message">Tell us about it *</label><textarea id="message" name="message" rows="5" required></textarea></div>
+                    <div class="form-card" data-reveal>
+                        <div class="form-card__head">
+                            <span class="eyebrow">Project Enquiry</span>
+                            <h3>Send us the essentials</h3>
+                            <p>Fill out the details below and your email client will open with your brief ready to send.</p>
+                        </div>
+                        <form id="contact-form" aria-label="Project enquiry form">
+                            <div class="form-grid">
+                                <div class="field">
+                                    <label for="name">Your name *</label>
+                                    <input id="name" name="name" type="text" placeholder="e.g. Aarav Kumar" autocomplete="name" required>
+                                </div>
+                                <div class="field">
+                                    <label for="email">Email address *</label>
+                                    <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+                                </div>
+                                <div class="field">
+                                    <label for="company">Company / organisation</label>
+                                    <input id="company" name="company" type="text" placeholder="Optional" autocomplete="organization">
+                                </div>
+                                <div class="field">
+                                    <label for="service">What are you looking for?</label>
+                                    <select id="service" name="service">
+                                        <option>Web development</option>
+                                        <option>Mobile app</option>
+                                        <option>UI / UX design</option>
+                                        <option>IT support &amp; cloud</option>
+                                        <option>Something else</option>
+                                    </select>
+                                </div>
+                                <div class="field field--full">
+                                    <label for="message">Project details *</label>
+                                    <textarea id="message" name="message" rows="5" placeholder="Tell us about your goals, timeline, and what you want to build..." required></textarea>
+                                </div>
                             </div>
-                            <p class="form-note">Submitting opens your email app with the message ready to send to
-                                infyzen.in@gmail.com. No data is stored on this website.</p>
-                            <button class="btn" type="submit" style="margin-top:1.5rem">Send enquiry <span class="arrow" aria-hidden="true">↗</span></button>
+                            <div class="form-card__footer">
+                                <button class="btn" type="submit">Send enquiry <span class="arrow" aria-hidden="true">↗</span></button>
+                                <p class="form-note">Opens your email app pre-filled for <strong>infyzen.in@gmail.com</strong>. No data is stored on this site.</p>
+                            </div>
                         </form>
                     </div>
                 </div>
 
-                <div class="map reveal">
+                <div class="map" data-reveal>
                     <iframe
                         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15561.746384849893!2d78.7190204!3d12.9392556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bad74cf54486569%3A0x7ea8cac31ac7c380!2sPernambut%2C%20Tamil%20Nadu%20635810!5e0!3m2!1sen!2sin!4v1692875429821!5m2!1sen!2sin"
                         title="Map showing Pernambut, Tamil Nadu, India" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
@@ -210,24 +227,22 @@
 
         <section class="section section--dark" aria-labelledby="faq-title">
             <div class="wrap">
-                <div class="section-head">
-                    <div class="section-head__meta">
-                        <span class="section-no">02</span>
-                        <span class="label label--accent">Good to know</span>
-                        <span class="label">Frequently asked</span>
-                    </div>
-                    <div class="reveal">
+                <div class="section-header" data-reveal>
+                    <div>
+                        <span class="eyebrow">Good to know</span>
                         <h2 id="faq-title">Before you write.</h2>
-                        <p>A few quick answers. Anything else, just ask.</p>
+                    </div>
+                    <div class="section-header__right">
+                        <p>A few quick answers about how we work. Anything else, just ask.</p>
+                        <a class="btn btn--glass btn--sm" href="/about/">More about the studio <span aria-hidden="true">→</span></a>
                     </div>
                 </div>
-                <div class="faq reveal">
+                <div class="faq" data-reveal>
                     <div class="faq__item"><details><summary>Where is Infyzen based?</summary><p>Infyzen is based in Pernambut, Tamil Nadu, India (postal code 635810). We work with clients across Tamil Nadu and worldwide.</p></details></div>
                     <div class="faq__item"><details><summary>What kind of projects do you take on?</summary><p>We design and build websites, e-commerce stores, mobile apps, internal platforms and design systems, and provide ongoing IT support.</p></details></div>
                     <div class="faq__item"><details><summary>How do we start a project?</summary><p>Send us a short brief using the contact form or by email. We discuss the goal, scope, timeline and budget, then send a clear proposal before any work begins.</p></details></div>
                     <div class="faq__item"><details><summary>Do you offer support after launch?</summary><p>Yes. We offer maintenance and support arrangements so your product stays secure, monitored and able to evolve after release.</p></details></div>
                 </div>
-                <p style="margin-top:2rem"><a class="text-link" href="/about/" style="border-color:var(--white)">More about the studio <span aria-hidden="true">→</span></a></p>
             </div>
         </section>
     </main>
@@ -265,6 +280,7 @@
                     </ul>
                 </div>
             </div>
+            <span class="footer-rule" aria-hidden="true"></span>
             <div class="footer-wordmark" aria-hidden="true">INFYZEN<i>.</i></div>
             <div class="footer-bottom label">
                 <span>© <span id="year">2026</span> Infyzen. All rights reserved.</span>

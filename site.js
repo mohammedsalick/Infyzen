@@ -164,7 +164,7 @@
   }
 
   var splitTargets = document.querySelectorAll(
-    ".hero-copy h1, .hero h1, .section-head h2, .pullquote, .cta-band h2"
+    ".hero-copy h1, .hero h1, .section-header h2, .section-head h2, .pullquote, .cta-card h2, .cta-band h2"
   );
   if (!prefersReduced && splitTargets.length) {
     splitTargets.forEach(splitWords);
@@ -340,22 +340,29 @@
     /* 2. Scroll-Linked Reveals ([data-reveal]) */
     var revealEls = gsap.utils.toArray("[data-reveal], .reveal");
     if (revealEls.length) {
-      gsap.set(revealEls, { opacity: 0, y: 28 });
+      gsap.set(revealEls, { opacity: 0, y: 24, transition: "none" });
       ScrollTrigger.batch(revealEls, {
-        start: "top 88%",
+        start: "top 92%",
         once: true,
         onEnter: function (batch) {
+          batch.forEach(function (el) {
+            el.classList.add("is-visible");
+          });
           gsap.to(batch, {
             opacity: 1,
             y: 0,
-            duration: 0.9,
-            stagger: 0.08,
+            duration: 0.75,
+            stagger: 0.06,
             ease: "power3.out",
-            clearProps: "transform"
+            clearProps: "transform,opacity,transition"
           });
         }
       });
     }
+
+    window.addEventListener("load", function () {
+      ScrollTrigger.refresh();
+    });
 
     /* 3. Scroll-Linked Photo Reveals ([data-photo-reveal]) */
     gsap.utils.toArray("[data-photo-reveal]").forEach(function (box) {
@@ -545,7 +552,7 @@
 
   /* ---------- Cursor spotlight & magnetic buttons ---------- */
   if (!prefersReduced && finePointer) {
-    document.querySelectorAll(".project-card, .service-row, .hero-panel").forEach(function (card) {
+    document.querySelectorAll(".project-card, .service-row, .capability-card, .hero-panel").forEach(function (card) {
       card.addEventListener("pointermove", function (event) {
         var rect = card.getBoundingClientRect();
         card.style.setProperty("--mx", (event.clientX - rect.left).toFixed(1) + "px");

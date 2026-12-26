@@ -35,9 +35,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
     <script src="/site.js" defer></script>
 
     <script type="application/ld+json">
@@ -142,67 +145,40 @@
     </nav>
 
     <main id="main">
-        <div class="wrap">
-            <nav class="breadcrumb" aria-label="Breadcrumb">
-                <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Services</span>
-            </nav>
-        </div>
 
-        <section class="hero" aria-labelledby="page-title">
+        <section class="page-hero" aria-labelledby="page-title">
             <div class="wrap">
-                <div class="hero-meta label">
-                    <span>02 / Capabilities</span>
-                    <span>What we do</span>
-                    <span class="label--accent">Four core services</span>
-                </div>
-                <div class="hero-grid">
-                    <div>
-                        <h1 id="page-title">Everything you need to <span class="italic">ship</span> with confidence.</h1>
-                        <p class="hero-lede">Strategy, design and engineering in one place. We take ideas from the first
-                            sketch to a working product, and stay available after launch.</p>
-                        <div class="hero-actions">
-                            <a class="btn" href="/contact/">Request a quote <span class="arrow" aria-hidden="true">↗</span></a>
-                            <a class="text-link" href="/work/">See it in practice <span aria-hidden="true">→</span></a>
-                        </div>
-                    </div>
-                    <div class="hero-panel reveal" role="img" aria-label="Infyzen studio mark on a dark grid">
-                        <div class="hero-panel__grid" aria-hidden="true"></div>
-                        <div class="hero-panel__block" aria-hidden="true"></div>
-                        <img src="/Infyzen-Wht.png" alt="" width="1024" height="1024">
-                        <span class="hero-panel__tag hero-panel__tag--tl">Fig. 02, Capabilities</span>
-                        <span class="hero-panel__tag hero-panel__tag--br">Design ↗ Engineering</span>
-                    </div>
+                <span class="pill-badge"><span class="pill-dot" aria-hidden="true"></span> Capabilities · Four Core Services</span>
+                <h1 id="page-title">Everything you need to <span class="text-gradient">ship with confidence.</span></h1>
+                <p class="hero-lede">Strategy, design, and engineering in one place. We take ideas from the first sketch to a working product, and stay available after launch.</p>
+                <div class="hero-actions">
+                    <a class="btn btn--light" href="/contact/">Request a quote <span class="arrow" aria-hidden="true">↗</span></a>
+                    <a class="btn btn--glass" href="/work/">See it in practice →</a>
                 </div>
             </div>
         </section>
 
-        <section class="section section--line" aria-labelledby="services-detail-title">
+        <section class="section section--soft" aria-labelledby="services-detail-title">
             <div class="wrap">
-                <div class="section-head">
-                    <div class="section-head__meta">
-                        <span class="section-no">01</span>
-                        <span class="label label--accent">The offering</span>
-                        <span class="label">Scope &amp; deliverables</span>
+                <div class="section-header" data-reveal>
+                    <div>
+                        <span class="eyebrow">The Offering</span>
+                        <h2 id="services-detail-title">Built around the outcome.</h2>
                     </div>
-                    <div class="reveal">
-                        <h2 id="services-detail-title">Built around the outcome, not the org chart.</h2>
-                        <p>Each engagement is scoped to the problem in front of us. These are the four disciplines we
-                            bring together most often.</p>
+                    <div class="section-header__right">
+                        <p>Each engagement is scoped to the problem in front of us. These are the four disciplines we bring together most often.</p>
                     </div>
                 </div>
 
-                <article class="service-detail reveal" id="web">
+                <article class="service-detail" data-reveal id="web">
                     <div>
-                        <span class="service-detail__no">01</span>
+                        <span class="capability-pill">01 · Web</span>
                         <h3>Web Development</h3>
-                        <p style="margin-top:1.5rem">Sites and web applications that load quickly, read clearly and scale
-                            with your business. From a focused marketing site to a full e-commerce or operations
-                            platform, we build for the long run.</p>
+                        <p style="margin-top:1.1rem">Sites and web applications that load quickly, read clearly, and scale with your business—from focused marketing sites to full operations platforms.</p>
+                        <p style="margin-top:1.5rem"><a class="btn btn--outline btn--sm" href="/contact/#contact-form">Discuss a web project ↗</a></p>
                     </div>
                     <div>
-                        <p>Corporate websites &amp; landing pages, e-commerce storefronts, content and booking systems,
-                            dashboards and internal tools, third-party API integrations, and performance and SEO
-                            foundations.</p>
+                        <p>Corporate websites &amp; landing pages, e-commerce storefronts, content and booking systems, dashboards, third-party API integrations, and SEO foundations.</p>
                         <ul class="deliverables">
                             <li>Responsive, accessible front end</li>
                             <li>Scalable back end &amp; database</li>
@@ -211,20 +187,18 @@
                             <li>Core Web Vitals optimisation</li>
                             <li>Technical SEO setup</li>
                         </ul>
-                        <p style="margin-top:2rem"><a class="text-link" href="/contact/#contact-form">Discuss a web project <span aria-hidden="true">→</span></a></p>
                     </div>
                 </article>
 
-                <article class="service-detail reveal" id="mobile">
+                <article class="service-detail" data-reveal id="mobile">
                     <div>
-                        <span class="service-detail__no">02</span>
+                        <span class="capability-pill">02 · Mobile</span>
                         <h3>Mobile Apps</h3>
-                        <p style="margin-top:1.5rem">Native-feeling iOS and Android products built from a single,
-                            well-structured codebase, so you reach both platforms without doubling the work.</p>
+                        <p style="margin-top:1.1rem">Native-feeling iOS and Android products built from a single, well-structured codebase so you reach both platforms without doubling the work.</p>
+                        <p style="margin-top:1.5rem"><a class="btn btn--outline btn--sm" href="/contact/#contact-form">Discuss a mobile app ↗</a></p>
                     </div>
                     <div>
-                        <p>Customer-facing apps, delivery and booking services, e-commerce experiences, field and
-                            operations tools, push notifications, offline support, and store submission support.</p>
+                        <p>Customer-facing apps, delivery and booking services, e-commerce experiences, field operations tools, push notifications, and store submission support.</p>
                         <ul class="deliverables">
                             <li>iOS &amp; Android apps</li>
                             <li>Backend &amp; admin dashboard</li>
@@ -233,21 +207,18 @@
                             <li>Play Store / App Store release</li>
                             <li>Post-launch updates</li>
                         </ul>
-                        <p style="margin-top:2rem"><a class="text-link" href="/contact/#contact-form">Discuss a mobile app <span aria-hidden="true">→</span></a></p>
                     </div>
                 </article>
 
-                <article class="service-detail reveal" id="design">
+                <article class="service-detail" data-reveal id="design">
                     <div>
-                        <span class="service-detail__no">03</span>
+                        <span class="capability-pill">03 · Design</span>
                         <h3>UI / UX Design</h3>
-                        <p style="margin-top:1.5rem">Interface design grounded in how people actually behave. We use
-                            clear hierarchy, disciplined typography and honest grids, then test the result with real
-                            users.</p>
+                        <p style="margin-top:1.1rem">Interface design grounded in how people actually behave—clear hierarchy, deliberate typography, and interactive prototypes tested with real users.</p>
+                        <p style="margin-top:1.5rem"><a class="btn btn--outline btn--sm" href="/contact/#contact-form">Discuss a design project ↗</a></p>
                     </div>
                     <div>
-                        <p>Product strategy workshops, user journeys and wireframes, design systems, interactive
-                            prototypes, visual design and brand-aligned digital identity.</p>
+                        <p>Product strategy workshops, user journeys and wireframes, reusable design systems, interactive prototypes, and brand-aligned digital identity.</p>
                         <ul class="deliverables">
                             <li>Discovery &amp; user research</li>
                             <li>Site maps &amp; wireframes</li>
@@ -256,21 +227,18 @@
                             <li>Clickable prototypes</li>
                             <li>Developer handoff assets</li>
                         </ul>
-                        <p style="margin-top:2rem"><a class="text-link" href="/contact/#contact-form">Discuss a design project <span aria-hidden="true">→</span></a></p>
                     </div>
                 </article>
 
-                <article class="service-detail reveal" id="support">
+                <article class="service-detail" data-reveal id="support">
                     <div>
-                        <span class="service-detail__no">04</span>
+                        <span class="capability-pill">04 · Cloud</span>
                         <h3>IT Support &amp; Cloud</h3>
-                        <p style="margin-top:1.5rem">Practical technical support that keeps your business running:
-                            dependable infrastructure, sensible security and someone who answers when something goes
-                            wrong.</p>
+                        <p style="margin-top:1.1rem">Practical technical support that keeps your business running: dependable infrastructure, sensible security, and someone who answers when it matters.</p>
+                        <p style="margin-top:1.5rem"><a class="btn btn--outline btn--sm" href="/contact/#contact-form">Discuss support ↗</a></p>
                     </div>
                     <div>
-                        <p>Cloud setup and migration, server and domain management, security configuration, backups and
-                            monitoring, troubleshooting, and ongoing maintenance for the systems we build.</p>
+                        <p>Cloud setup and migration, server and domain management, security configuration, automated backups, monitoring, and ongoing maintenance.</p>
                         <ul class="deliverables">
                             <li>Cloud hosting &amp; deployment</li>
                             <li>Domain &amp; email setup</li>
@@ -279,7 +247,6 @@
                             <li>On-call troubleshooting</li>
                             <li>Monthly maintenance</li>
                         </ul>
-                        <p style="margin-top:2rem"><a class="text-link" href="/contact/#contact-form">Discuss support <span aria-hidden="true">→</span></a></p>
                     </div>
                 </article>
             </div>
@@ -287,42 +254,39 @@
 
         <section class="section section--dark" aria-labelledby="engage-title">
             <div class="wrap">
-                <div class="section-head">
-                    <div class="section-head__meta">
-                        <span class="section-no">02</span>
-                        <span class="label label--accent">Engagement</span>
-                        <span class="label">Ways to work together</span>
-                    </div>
-                    <div class="reveal">
+                <div class="section-header" data-reveal>
+                    <div>
+                        <span class="eyebrow">Engagement</span>
                         <h2 id="engage-title">One project, or a long-term partner.</h2>
-                        <p>Some clients need a single, well-defined build. Others want a studio on call. We can do
-                            either, and we will tell you which one actually fits.</p>
+                    </div>
+                    <div class="section-header__right">
+                        <p>Some clients need a single, well-defined build. Others want a studio on call. We do either, and we will tell you which fits best.</p>
                     </div>
                 </div>
-                <div class="two-col reveal">
-                    <div class="value" style="border-color:var(--accent)">
-                        <span class="label label--accent">A / Project</span>
+                <div class="cards-grid cards-grid--2" data-reveal>
+                    <div class="capability-card">
+                        <div class="capability-card__top"><span class="capability-pill">Option A · Project</span></div>
                         <h3>Fixed-scope build</h3>
-                        <p>A defined deliverable with agreed milestones, timeline and budget. Ideal for a new website,
-                            app or platform where the requirements are clear.</p>
+                        <p>A defined deliverable with agreed milestones, timeline, and budget. Ideal for a new website, app, or platform where requirements are clear.</p>
                     </div>
-                    <div class="value" style="border-color:var(--accent)">
-                        <span class="label label--accent">B / Retainer</span>
+                    <div class="capability-card">
+                        <div class="capability-card__top"><span class="capability-pill">Option B · Retainer</span></div>
                         <h3>Ongoing partnership</h3>
-                        <p>Reserved capacity for continuous design and development work, maintenance and iteration,
-                            with priority access to the team.</p>
+                        <p>Reserved capacity for continuous design and development work, maintenance, and iteration—with priority access to the team.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="cta-band">
-            <div class="wrap cta-band__inner">
-                <div>
-                    <span class="label">Next step</span>
-                    <h2>Tell us what you're building.</h2>
+        <section class="section section--cta" style="padding-top:clamp(3rem,6vw,5rem)">
+            <div class="wrap">
+                <div class="cta-card" data-reveal>
+                    <div>
+                        <span class="pill-badge">Next step</span>
+                        <h2>Tell us what you're building.</h2>
+                    </div>
+                    <a class="btn btn--light" href="/contact/">Start a conversation <span class="arrow" aria-hidden="true">↗</span></a>
                 </div>
-                <a class="btn btn--light" href="/contact/">Start a conversation <span class="arrow" aria-hidden="true">↗</span></a>
             </div>
         </section>
     </main>
@@ -360,6 +324,7 @@
                     </ul>
                 </div>
             </div>
+            <span class="footer-rule" aria-hidden="true"></span>
             <div class="footer-wordmark" aria-hidden="true">INFYZEN<i>.</i></div>
             <div class="footer-bottom label">
                 <span>© <span id="year">2026</span> Infyzen. All rights reserved.</span>

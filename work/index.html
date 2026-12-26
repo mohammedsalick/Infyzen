@@ -35,9 +35,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
     <script src="/site.js" defer></script>
 
     <script type="application/ld+json">
@@ -115,54 +118,37 @@
     </nav>
 
     <main id="main">
-        <div class="wrap">
-            <nav class="breadcrumb" aria-label="Breadcrumb">
-                <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Work</span>
-            </nav>
-        </div>
 
-        <section class="hero" aria-labelledby="page-title">
+        <section class="page-hero" aria-labelledby="page-title">
             <div class="wrap">
-                <div class="hero-meta label">
-                    <span>03 / Selected work</span>
-                    <span>The portfolio</span>
-                    <span class="label--accent">07 projects</span>
-                </div>
-                <div class="hero-grid">
-                    <div>
-                        <h1 id="page-title">A body of work, <span class="italic">not</span> a sales pitch.</h1>
-                        <p class="hero-lede">Products built for local businesses and global audiences, each one a
-                            question answered with design, engineering and a little stubbornness about quality.</p>
-                    </div>
-                    <div class="hero-panel reveal" role="img" aria-label="Infyzen studio mark on a dark grid">
-                        <div class="hero-panel__grid" aria-hidden="true"></div>
-                        <div class="hero-panel__block" aria-hidden="true"></div>
-                        <img src="/Infyzen-Wht.png" alt="" width="1024" height="1024">
-                        <span class="hero-panel__tag hero-panel__tag--tl">Fig. 03, Index</span>
-                        <span class="hero-panel__tag hero-panel__tag--br">01 → 07</span>
-                    </div>
+                <span class="pill-badge"><span class="pill-dot" aria-hidden="true"></span> Portfolio · 07 Shipped Products</span>
+                <h1 id="page-title">A body of work, <span class="text-gradient">built to last.</span></h1>
+                <p class="hero-lede">Products built for local businesses and global audiences—each one a problem solved with clear design, serious engineering, and attention to detail.</p>
+                <div class="hero-actions">
+                    <a class="btn btn--light" href="#projects-grid">Browse projects <span class="arrow" aria-hidden="true">↓</span></a>
+                    <a class="btn btn--glass" href="/contact/">Start a project ↗</a>
                 </div>
             </div>
         </section>
 
-        <section class="section section--line" aria-labelledby="index-title">
+        <section class="section section--soft" id="projects-grid" aria-labelledby="index-title">
             <div class="wrap">
-                <div class="section-head">
-                    <div class="section-head__meta">
-                        <span class="section-no">01</span>
-                        <span class="label label--accent">The index</span>
-                        <span class="label">Click any card to visit</span>
+                <div class="section-header" data-reveal>
+                    <div>
+                        <span class="eyebrow">Selected Work</span>
+                        <h2 id="index-title">Seven products. One standard.</h2>
                     </div>
-                    <div class="reveal">
-                        <h2 id="index-title">Seven projects. One standard.</h2>
-                        <p>Apps, platforms and websites, from a neighbourhood delivery service to a full hospital
-                            management system.</p>
+                    <div class="section-header__right">
+                        <p>Apps, platforms, and websites—from a neighbourhood delivery network to a full clinic management system.</p>
                     </div>
                 </div>
 
-                <div class="project-grid reveal">
+                <div class="project-grid" data-reveal>
                     <article class="project-card">
-                        <div class="project-card__top"><span class="project-card__no">01</span><span class="project-card__meta label">Mobile app / Delivery</span></div>
+                        <div class="project-card__top">
+                            <span class="project-card__no">01</span>
+                            <span class="project-card__pill">Mobile App · Delivery</span>
+                        </div>
                         <h3>Speedzy</h3>
                         <p class="project-card__desc">A food, grocery and parcel delivery app for Pernambut, paired with a dynamic logistics backend.</p>
                         <div class="project-card__links">
@@ -172,9 +158,12 @@
                         </div>
                     </article>
                     <article class="project-card">
-                        <div class="project-card__top"><span class="project-card__no">02</span><span class="project-card__meta label">Web + app / Service</span></div>
+                        <div class="project-card__top">
+                            <span class="project-card__no">02</span>
+                            <span class="project-card__pill">Web + App · Service</span>
+                        </div>
                         <h3>IronZone</h3>
-                        <p class="project-card__desc">A dual-platform service for professional clothes ironing, book a pickup, track the order and pay with ease.</p>
+                        <p class="project-card__desc">A dual-platform service for professional clothes ironing—book a pickup, track the order, and pay with ease.</p>
                         <div class="project-card__links">
                             <a href="http://ironzone.in/" target="_blank" rel="noopener noreferrer">Website ↗</a>
                             <a href="https://play.google.com/store/apps/details?id=com.infyzen.ironzone" target="_blank" rel="noopener noreferrer">Play Store ↗</a>
@@ -182,15 +171,21 @@
                         </div>
                     </article>
                     <article class="project-card">
-                        <div class="project-card__top"><span class="project-card__no">03</span><span class="project-card__meta label">Platform / Healthcare</span></div>
+                        <div class="project-card__top">
+                            <span class="project-card__no">03</span>
+                            <span class="project-card__pill">Platform · Healthcare</span>
+                        </div>
                         <h3>Clinic Management System</h3>
-                        <p class="project-card__desc">An end-to-end platform unifying reception, doctors, pharmacy, diagnostics and administration in one place.</p>
+                        <p class="project-card__desc">An end-to-end platform unifying reception, doctors, pharmacy, diagnostics, and administration in one place.</p>
                         <div class="project-card__links">
                             <a href="/contact/">Request a demo ↗</a>
                         </div>
                     </article>
                     <article class="project-card">
-                        <div class="project-card__top"><span class="project-card__no">04</span><span class="project-card__meta label">Mobile app / Bookings</span></div>
+                        <div class="project-card__top">
+                            <span class="project-card__no">04</span>
+                            <span class="project-card__pill">Mobile App · Bookings</span>
+                        </div>
                         <h3>Mehfil</h3>
                         <p class="project-card__desc">A full-stack app that connects people with premium venues and catering services for events.</p>
                         <div class="project-card__links">
@@ -200,9 +195,12 @@
                         </div>
                     </article>
                     <article class="project-card">
-                        <div class="project-card__top"><span class="project-card__no">05</span><span class="project-card__meta label">E-commerce / Retail</span></div>
+                        <div class="project-card__top">
+                            <span class="project-card__no">05</span>
+                            <span class="project-card__pill">E-commerce · Retail</span>
+                        </div>
                         <h3>5Rose Store</h3>
-                        <p class="project-card__desc">A cross-platform shopping app with browsing, cart management and secure checkout.</p>
+                        <p class="project-card__desc">A cross-platform shopping app with browsing, cart management, and secure checkout.</p>
                         <div class="project-card__links">
                             <a href="https://5rose.infyzen.in/" target="_blank" rel="noopener noreferrer">Website ↗</a>
                             <a href="https://play.google.com/store/apps/details?id=in.infyzen.fiverose" target="_blank" rel="noopener noreferrer">Play Store ↗</a>
@@ -210,15 +208,21 @@
                         </div>
                     </article>
                     <article class="project-card">
-                        <div class="project-card__top"><span class="project-card__no">06</span><span class="project-card__meta label">E-commerce / Showroom</span></div>
+                        <div class="project-card__top">
+                            <span class="project-card__no">06</span>
+                            <span class="project-card__pill">E-commerce · Showroom</span>
+                        </div>
                         <h3>OSSVVEL TILES</h3>
                         <p class="project-card__desc">A modern showcase and commerce site for a premium tiles showroom in Kanchipuram, with integrated enquiries.</p>
                         <div class="project-card__links">
                             <a href="https://ossvveltiles.com/" target="_blank" rel="noopener noreferrer">Visit website ↗</a>
                         </div>
                     </article>
-                    <article class="project-card">
-                        <div class="project-card__top"><span class="project-card__no">07</span><span class="project-card__meta label">Experimental / AI</span></div>
+                    <article class="project-card project-card--wide">
+                        <div class="project-card__top">
+                            <span class="project-card__no">07</span>
+                            <span class="project-card__pill">Experimental · AI</span>
+                        </div>
                         <h3>Trend2Media</h3>
                         <p class="project-card__desc">An AI-powered platform that generates engaging images and videos automatically from live news headlines.</p>
                         <div class="project-card__links">
@@ -231,34 +235,45 @@
 
         <section class="section section--dark">
             <div class="wrap">
-                <div class="section-head">
-                    <div class="section-head__meta">
-                        <span class="section-no">02</span>
-                        <span class="label label--accent">Behind the work</span>
-                        <span class="label">What connects them</span>
+                <div class="section-header" data-reveal>
+                    <div>
+                        <span class="eyebrow">Behind the work</span>
+                        <h2>Different problems. Same approach.</h2>
                     </div>
-                    <div class="reveal">
-                        <h2>Different problems. The same approach.</h2>
-                        <p>Whether it is healthcare, retail or logistics, the pattern is identical: understand the
-                            people, remove the friction, then build something that keeps working.</p>
-                        <p style="margin-top:1.5rem"><a class="text-link" href="/about/" style="border-color:var(--white)">How we work <span aria-hidden="true">→</span></a></p>
+                    <div class="section-header__right">
+                        <p>Whether it is healthcare, retail, or logistics, the pattern is identical: understand the people, remove the friction, and build something that lasts.</p>
+                        <a class="btn btn--glass btn--sm" href="/about/">How we work <span aria-hidden="true">→</span></a>
                     </div>
                 </div>
-                <div class="value-grid reveal">
-                    <div class="value" style="border-color:var(--accent)"><span class="label label--accent">01</span><h3>Real constraints</h3><p>We design for actual devices, budgets and teams, not idealised ones.</p></div>
-                    <div class="value" style="border-color:var(--accent)"><span class="label label--accent">02</span><h3>Visible progress</h3><p>Short cycles and working previews mean you see the product taking shape.</p></div>
-                    <div class="value" style="border-color:var(--accent)"><span class="label label--accent">03</span><h3>Long life</h3><p>We build for maintenance, so the system still makes sense two years later.</p></div>
+                <div class="cards-grid cards-grid--3" data-reveal>
+                    <div class="capability-card">
+                        <div class="capability-card__top"><span class="capability-pill">01</span></div>
+                        <h3>Real constraints</h3>
+                        <p>We design for actual devices, budgets, and teams—not idealised ones.</p>
+                    </div>
+                    <div class="capability-card">
+                        <div class="capability-card__top"><span class="capability-pill">02</span></div>
+                        <h3>Visible progress</h3>
+                        <p>Short cycles and working previews mean you see the product taking shape early.</p>
+                    </div>
+                    <div class="capability-card">
+                        <div class="capability-card__top"><span class="capability-pill">03</span></div>
+                        <h3>Long life</h3>
+                        <p>We build for maintainability, so the system still makes sense years after launch.</p>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section class="cta-band">
-            <div class="wrap cta-band__inner">
-                <div>
-                    <span class="label">Your project could be next</span>
-                    <h2>Let's build something worth showing.</h2>
+        <section class="section section--cta" style="padding-top:clamp(3rem,6vw,5rem)">
+            <div class="wrap">
+                <div class="cta-card" data-reveal>
+                    <div>
+                        <span class="pill-badge">Your project could be next</span>
+                        <h2>Let's build something worth showing.</h2>
+                    </div>
+                    <a class="btn btn--light" href="/contact/">Start a project <span class="arrow" aria-hidden="true">↗</span></a>
                 </div>
-                <a class="btn btn--light" href="/contact/">Start a project <span class="arrow" aria-hidden="true">↗</span></a>
             </div>
         </section>
     </main>
@@ -296,6 +311,7 @@
                     </ul>
                 </div>
             </div>
+            <span class="footer-rule" aria-hidden="true"></span>
             <div class="footer-wordmark" aria-hidden="true">INFYZEN<i>.</i></div>
             <div class="footer-bottom label">
                 <span>© <span id="year">2026</span> Infyzen. All rights reserved.</span>
