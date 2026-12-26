@@ -1,0 +1,124 @@
+# Infyzen Software & IT Solutions — Complete Knowledge Base
+
+> Infyzen is an independent software and digital product studio based in Pernambut, Tamil Nadu, India. We partner with startups, local enterprises, and global businesses to design, engineer, launch, and maintain websites, mobile apps, and custom platforms.
+
+## Studio Profile
+
+- **Brand Name**: Infyzen (Infyzen Software & IT Solutions)
+- **Website**: https://infyzen.in/
+- **Primary Contact**: Mohammed Aarif M A
+- **Lead Developer**: Mohammed Salick M A (https://salick.vercel.app)
+- **Email**: infyzen.in@gmail.com
+- **Phone / WhatsApp**: +91 98453 81450
+- **Address**: Pernambut, Vellore District, Tamil Nadu 635810, India
+- **Coordinates**: 12.9392556° N, 78.7190204° E
+- **Working Hours**: Monday – Saturday, 9:00 AM – 6:00 PM IST
+- **Languages**: English, Tamil
+- **Area Served**: Pernambut, Vellore, Ambur, Gudiyatham, Tamil Nadu, India, and Worldwide
+
+---
+
+## Services & Deliverables
+
+### 1. Web Development (https://infyzen.in/services/#web)
+Fast, accessible websites and scalable web applications built on modern foundations.
+- Responsive, accessible front end
+- Scalable back end & database
+- CMS or custom admin panel
+- Payment & booking integrations
+- Core Web Vitals optimisation
+- Technical SEO setup
+
+### 2. Mobile Apps (https://infyzen.in/services/#mobile)
+Cross-platform iOS and Android products built from a single, maintainable codebase.
+- iOS & Android apps
+- Backend & admin dashboard
+- Authentication & payment gateways
+- Real-time tracking & maps
+- Google Play Store & Apple App Store release support
+- Post-launch updates & maintenance
+
+### 3. UI / UX Design (https://infyzen.in/services/#design)
+Research-led interface design grounded in clear hierarchy and real user behaviour.
+- Discovery & user research
+- Site maps & wireframes
+- High-fidelity UI design
+- Reusable design systems
+- Clickable interactive prototypes
+- Developer handoff assets
+
+### 4. IT Support & Cloud (https://infyzen.in/services/#support)
+Dependable infrastructure, sensible security, and ongoing technical support.
+- Cloud hosting & deployment
+- Domain & business email setup
+- Security hardening & automated backups
+- Monitoring & uptime checks
+- On-call troubleshooting
+- Monthly maintenance retainers
+
+### Engagement Models
+- **Fixed-scope build**: Defined deliverable with agreed milestones, timeline, and budget.
+- **Ongoing partnership (Retainer)**: Reserved capacity for continuous design, development, maintenance, and iteration.
+
+---
+
+## Shipped Portfolio (8 Products)
+
+1. **Speedzy** — *Mobile App · Delivery*
+   - Description: Food, grocery, and parcel delivery app for the Pernambut community with a dynamic logistics backend.
+   - Website: https://speedzy.shop/
+   - Play Store: https://play.google.com/store/apps/details?id=com.mohammed_salick.Speedzy
+   - App Store: https://apps.apple.com/in/app/speedzy/id6747835648
+
+2. **IronZone** — *Web + App · Service*
+   - Description: Dual-platform service for professional clothes ironing—pickup scheduling, order tracking, and payments.
+   - Website: http://ironzone.in/
+   - Play Store: https://play.google.com/store/apps/details?id=com.infyzen.ironzone
+   - App Store: https://apps.apple.com/app/id6752514444
+
+3. **School Management System ERP** — *Platform · Education ERP*
+   - Description: Comprehensive school ERP unifying admissions, attendance, academics, fees, exams, transport, and parent communication.
+   - Demo / Enquiry: https://infyzen.in/contact/
+
+4. **Clinic Management System** — *Platform · Healthcare*
+   - Description: End-to-end platform unifying reception, doctors, pharmacy, diagnostics, and administration in one place.
+   - Demo / Enquiry: https://infyzen.in/contact/
+
+5. **Mehfil** — *Mobile App · Bookings*
+   - Description: Full-stack booking app connecting people with premium venues and catering services for events.
+   - Website: https://mehfil.infyzen.in/
+   - Play Store: https://play.google.com/store/apps/details?id=in.infyzen.mehfil
+   - App Store: https://apps.apple.com/us/app/mehfil-venue-booking-app/id6792354908
+
+6. **5Rose Store** — *E-commerce · Retail*
+   - Description: Cross-platform shopping app with browsing, cart management, and secure checkout.
+   - Website: https://5rose.infyzen.in/
+   - Play Store: https://play.google.com/store/apps/details?id=in.infyzen.fiverose
+   - App Store: https://apps.apple.com/us/app/5rose-store/id6796580768
+
+7. **OSSVVEL TILES** — *E-commerce · Showroom*
+   - Description: Modern showcase and commerce site for a premium tiles showroom in Kanchipuram with integrated enquiries.
+   - Website: https://ossvveltiles.com/
+
+8. **Trend2Media** — *Experimental · AI*
+   - Description: AI-powered platform that automatically generates images and videos from live news headlines.
+   - Preview: https://trend2media.vercel.app/
+
+---
+
+## Process
+
+1. **Discover**: Listen, map the problem, audience, and constraints, and define measurable success.
+2. **Design**: Information architecture, content, and interactive prototypes before writing production code.
+3. **Build**: Lean, maintainable engineering in short visible increments tested on real devices.
+4. **Support**: Launch is the midpoint—ongoing monitoring, fixes, and iterations.
+
+---
+
+## Frequently Asked Questions
+
+- **Where is Infyzen based?** Pernambut, Tamil Nadu, India (635810), serving clients across Tamil Nadu, India, and worldwide.
+- **What kind of projects does Infyzen take on?** Websites, e-commerce stores, mobile apps (iOS & Android), School ERP & Clinic Management platforms, UI/UX design systems, and IT/cloud support.
+- **How do we start a project?** Send a brief via https://infyzen.in/contact/ or email infyzen.in@gmail.com. We review goals, scope, timeline, and budget and send a clear proposal before work begins.
+- **Does Infyzen offer post-launch support?** Yes, via maintenance and support retainers.
+

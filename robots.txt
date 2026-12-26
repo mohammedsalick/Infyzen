@@ -1,4 +1,37 @@
+# Infyzen Software & IT Solutions — Search & AI Agent Crawling Rules
+# LLM Context: https://infyzen.in/llms.txt
+# Full Context: https://infyzen.in/llms-full.txt
+
 User-agent: *
+Allow: /
+
+# OpenAI / ChatGPT
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Google AI
+User-agent: Google-Extended
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://infyzen.in/sitemap.xml

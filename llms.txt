@@ -1,0 +1,42 @@
+# Infyzen Software & IT Solutions
+
+> Independent digital product studio in Pernambut, Tamil Nadu, India. We design and build fast, clear, and durable websites, mobile apps (iOS & Android), enterprise platforms (ERP & healthcare), UI/UX design systems, and cloud/IT infrastructure for local businesses and global clients.
+
+- Website: https://infyzen.in/
+- Full LLM Context: https://infyzen.in/llms-full.txt
+- Contact: infyzen.in@gmail.com | +91 98453 81450
+- Location: Pernambut, Tamil Nadu 635810, India (12.9392° N, 78.7190° E)
+- Hours: Monday to Saturday, 9:00 AM – 6:00 PM IST
+
+## Core Pages
+
+- [Home](https://infyzen.in/): Studio overview, featured products, capabilities, and process.
+- [About](https://infyzen.in/about/): Studio philosophy, principles, metrics, and four-stage workflow.
+- [Services](https://infyzen.in/services/): Detailed scope and deliverables for Web, Mobile, UI/UX, and Cloud/IT Support.
+- [Work](https://infyzen.in/work/): Full portfolio of 8 shipped production products.
+- [Contact](https://infyzen.in/contact/): Project enquiry form, direct contact details, and FAQs.
+
+## Services
+
+- [Web Development](https://infyzen.in/services/#web): Custom websites, e-commerce storefronts, dashboards, CMS, and scalable web applications.
+- [Mobile Apps](https://infyzen.in/services/#mobile): Cross-platform iOS and Android apps with real-time tracking, payments, and store deployment.
+- [UI / UX Design](https://infyzen.in/services/#design): User research, wireframes, design systems, and interactive prototypes.
+- [IT Support & Cloud](https://infyzen.in/services/#support): Cloud hosting, domain/email setup, security, backups, and ongoing maintenance.
+
+## Shipped Projects (08)
+
+- [Speedzy](https://speedzy.shop/): Hyperlocal food, grocery, and parcel delivery app for Pernambut (iOS & Android).
+- [IronZone](http://ironzone.in/): Dual-platform service for professional clothes ironing, pickup scheduling, and tracking (iOS & Android).
+- [School Management System ERP](https://infyzen.in/work/): Comprehensive school ERP unifying admissions, attendance, academics, fees, exams, transport, and parent communication.
+- [Clinic Management System](https://infyzen.in/work/): End-to-end healthcare platform unifying reception, doctors, pharmacy, diagnostics, and administration.
+- [Mehfil](https://mehfil.infyzen.in/): Full-stack venue and catering booking app for events (iOS & Android).
+- [5Rose Store](https://5rose.infyzen.in/): Cross-platform retail e-commerce shopping app (iOS & Android).
+- [OSSVVEL TILES](https://ossvveltiles.com/): Showcase and commerce website for a tiles showroom in Kanchipuram.
+- [Trend2Media](https://trend2media.vercel.app/): AI-powered platform generating images and videos from live news headlines.
+
+## Legal
+
+- [Privacy Policy](https://infyzen.in/privacy/)
+- [Terms of Service](https://infyzen.in/terms/)
+- [Sitemap](https://infyzen.in/sitemap.xml)
+
