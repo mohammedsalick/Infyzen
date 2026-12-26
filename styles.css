@@ -329,9 +329,11 @@ button:hover .arrow {
   justify-content: center;
   width: 42px;
   height: 42px;
-  border: 1px solid var(--ink);
-  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper-2);
   cursor: pointer;
+  flex-shrink: 0;
 }
 
 .menu-btn span {
@@ -1675,7 +1677,11 @@ button:hover .arrow {
   }
 }
 
-@media (max-width: 820px) {
+@media (max-width: 900px) {
+  .header-inner {
+    gap: 1rem;
+  }
+
   .desktop-nav {
     display: none;
   }
@@ -1688,18 +1694,7 @@ button:hover .arrow {
     display: none;
   }
 
-  .stat-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .stat:nth-child(2) {
-    border-right: 0;
-  }
-
-  .stat:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--line);
-  }
-
+  .contact-grid,
   .value-grid,
   .project-grid,
   .two-col {
@@ -1707,24 +1702,22 @@ button:hover .arrow {
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
   .brand-sub {
     display: none;
   }
 
-  .hero h1 {
-    font-size: clamp(3.2rem, 15vw, 5rem);
+  .hero-copy h1,
+  .page-hero h1 {
+    font-size: clamp(2.25rem, 9.5vw, 3.4rem);
+    line-height: 1.02;
   }
 
-  .contact-grid,
   .form-grid,
   .timeline__row,
-  .contact-item {
+  .contact-item,
+  .stat-grid {
     grid-template-columns: 1fr;
-  }
-
-  .contact-item__label {
-    margin-bottom: -0.5rem;
   }
 
   .footer-grid {
@@ -1733,6 +1726,10 @@ button:hover .arrow {
 
   .footer-bottom {
     flex-direction: column;
+  }
+
+  .footer-wordmark {
+    font-size: clamp(2.6rem, 15vw, 4.5rem);
   }
 }
 
@@ -2295,18 +2292,51 @@ button:hover .arrow {
   }
 
   .zp {
-    height: 220vh;
+    height: 200vh;
   }
 
   .zp-frame {
-    width: 40vw;
-    height: 20vh;
-    padding: 1rem;
+    width: 42vw;
+    height: 17vh;
+    padding: 0.9rem;
+  }
+
+  .zp-frame strong {
+    font-size: 1.05rem;
   }
 
   .zp-frame--center {
-    width: 44vw;
-    height: 24vh;
+    width: 52vw;
+    height: 22vh;
+  }
+
+  .zp-1 .zp-frame {
+    top: -22vh;
+    left: 14vw;
+  }
+
+  .zp-2 .zp-frame {
+    top: -8vh;
+    left: -20vw;
+  }
+
+  .zp-3 .zp-frame {
+    left: 22vw;
+  }
+
+  .zp-4 .zp-frame {
+    top: 22vh;
+    left: 12vw;
+  }
+
+  .zp-5 .zp-frame {
+    top: 21vh;
+    left: -18vw;
+  }
+
+  .zp-6 .zp-frame {
+    top: -22vh;
+    left: -18vw;
   }
 
   .image-accordion {
@@ -2316,15 +2346,32 @@ button:hover .arrow {
 
   .accordion-photo {
     flex: none !important;
-    min-height: 140px;
+    min-height: 0;
   }
 
-  .accordion-photo.is-active {
-    min-height: 290px;
+  .accordion-trigger {
+    position: relative;
+    height: auto;
+    gap: 1.25rem;
+    padding: 1.35rem;
   }
 
   .accordion-photo.is-active .accordion-title {
-    transform: translateY(-96px);
+    transform: none;
+    font-size: 1.75rem;
+    margin-bottom: 0;
+  }
+
+  .accordion-detail {
+    position: static;
+    padding: 0 1.35rem 1.35rem;
+    display: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .accordion-photo.is-active .accordion-detail {
+    display: block;
   }
 }
 
