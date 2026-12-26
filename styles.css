@@ -1327,17 +1327,26 @@ button:hover .arrow {
   color: var(--accent);
 }
 
+.footer-rule {
+  display: block;
+  height: 1px;
+  background: var(--accent);
+  opacity: 0.7;
+  transform-origin: left center;
+  will-change: transform;
+}
+
 .footer-wordmark {
   font-weight: 800;
   font-size: clamp(3.5rem, 13.5vw, 13rem);
   line-height: 0.85;
   letter-spacing: -0.07em;
   white-space: nowrap;
-  border-top: 1px solid var(--line-light);
   padding-top: clamp(1.5rem, 3vw, 2.5rem);
   overflow: hidden;
   user-select: none;
   -webkit-user-select: none;
+  will-change: transform;
 }
 
 .footer-wordmark .fw-char {
@@ -1547,49 +1556,159 @@ button:hover .arrow {
   }
 }
 
-/* ---------- Sticky Scroll Hero (.hero-scroll) ---------- */
+/* ---------- Sticky Scroll Hero (.hero-scroll / .image-hero) ---------- */
 .hero-scroll {
   position: relative;
-  min-height: 155vh;
+  height: 175vh;
   background: var(--paper-2);
 }
 
-.hero-sticky {
+.hero-sticky.image-hero {
   position: sticky;
-  top: 72px;
-  min-height: calc(100svh - 72px);
+  top: 0;
+  height: 100svh;
+  min-height: 600px;
   display: flex;
   align-items: center;
-  background: var(--paper);
-  transform-origin: center top;
-  will-change: transform, border-radius;
+  background: var(--ink);
+  color: var(--white);
+  clip-path: inset(12px 18px 0px round 24px);
+  -webkit-clip-path: inset(12px 18px 0px round 24px);
+  will-change: clip-path;
   overflow: hidden;
+  padding-top: 72px;
 }
 
-.hero-sticky .wrap {
+.hero-background {
+  position: absolute;
+  inset: -4% 0 0;
+  height: 108%;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.hero-bg-grid {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.hero-bg-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 76% 36%, rgba(228, 69, 47, 0.34), transparent 52%),
+    radial-gradient(circle at 18% 78%, rgba(228, 69, 47, 0.14), transparent 48%);
+}
+
+.hero-background img {
+  position: absolute;
+  right: 4vw;
+  top: 50%;
+  transform: translateY(-50%);
+  width: clamp(280px, 38vw, 540px);
+  opacity: 0.16;
+  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.5));
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(20, 20, 20, 0.92) 0%, rgba(20, 20, 20, 0.55) 60%, rgba(20, 20, 20, 0.25) 100%),
+    linear-gradient(180deg, rgba(20, 20, 20, 0.5) 0%, transparent 35%, rgba(20, 20, 20, 0.72) 100%);
+}
+
+.hero-content {
   position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.hero-copy {
+  max-width: 720px;
+}
+
+.hero-location {
+  color: var(--accent);
+  margin: 0 0 1.25rem;
+}
+
+.hero-copy h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(3.4rem, 7.6vw, 7.4rem);
+  line-height: 0.92;
+  letter-spacing: -0.04em;
+  margin: 0;
+  color: var(--white);
+  text-wrap: balance;
+}
+
+.hero-copy h1 .italic {
+  display: block;
+}
+
+.hero-copy .hero-lede {
+  color: #d6d3cb;
+  max-width: 44ch;
+  margin-top: clamp(1.4rem, 3vw, 2.2rem);
+}
+
+.hero-visit {
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.hero-visit:hover {
+  color: var(--accent);
+  border-color: var(--accent);
 }
 
 .hero-scroll-cue {
+  position: absolute;
+  top: 50%;
+  right: var(--pad);
+  transform: translateY(-50%);
   display: inline-flex;
   align-items: center;
   gap: 0.85rem;
-  margin-top: 2rem;
-  color: var(--muted);
-  transition: opacity 0.4s var(--ease);
+  color: rgba(255, 255, 255, 0.75);
 }
 
 .hero-scroll-cue__pill {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 46px;
-  border: 1px solid var(--line);
+  width: 36px;
+  height: 48px;
+  border: 1px solid rgba(255, 255, 255, 0.42);
   border-radius: 999px;
-  font-size: 0.9rem;
-  color: var(--ink);
+  font-size: 0.95rem;
+  color: var(--white);
   animation: scroll-cue-bob 2s ease-in-out infinite;
+}
+
+.hero-bottom-bar {
+  position: absolute;
+  left: var(--pad);
+  right: var(--pad);
+  bottom: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 2rem;
+  color: rgba(255, 255, 255, 0.65);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding-top: 1rem;
+}
+
+.hero-reference {
+  margin-left: auto;
+  color: var(--accent);
 }
 
 @keyframes scroll-cue-bob {
@@ -1645,7 +1764,7 @@ button:hover .arrow {
 /* ---------- 300vh Sticky Zoom Parallax (.zp) ---------- */
 .zp {
   position: relative;
-  height: 280vh;
+  height: 300vh;
   background: var(--paper-2);
   border-bottom: 1px solid var(--line);
 }
@@ -1783,6 +1902,17 @@ button:hover .arrow {
   height: 22vh;
   top: 28vh;
   left: -23vw;
+}
+
+.zp-6 .zp-frame {
+  width: 17vw;
+  height: 18vh;
+  top: -26vh;
+  left: -22vw;
+}
+
+[data-photo-reveal] {
+  overflow: hidden;
 }
 
 /* ---------- Expanding Accordion (.image-accordion) ---------- */
@@ -1951,12 +2081,33 @@ button:hover .arrow {
 
 @media (max-width: 900px) {
   .hero-scroll {
+    height: auto;
     min-height: auto;
   }
 
-  .hero-sticky {
+  .hero-sticky,
+  .hero-sticky.image-hero {
     position: static;
-    min-height: auto;
+    height: auto;
+    min-height: 540px;
+    clip-path: none;
+    -webkit-clip-path: none;
+    padding-block: clamp(3.5rem, 8vw, 5.5rem) 2.5rem;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3rem;
+  }
+
+  .hero-bottom-bar {
+    position: static;
+    width: 100%;
+  }
+
+  .hero-reference {
+    margin-left: 0;
   }
 
   .hero-scroll-cue {
