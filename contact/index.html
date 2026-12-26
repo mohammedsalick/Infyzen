@@ -38,7 +38,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap"
-        rel="stylesheet">
+        rel="stylesheet" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="/styles.css">
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
@@ -181,7 +181,7 @@
                             <h3>Send us the essentials</h3>
                             <p>Fill out the details below and your email client will open with your brief ready to send.</p>
                         </div>
-                        <form id="contact-form" aria-label="Project enquiry form">
+                        <form id="contact-form" aria-label="Project enquiry form" toolname="submit_project_enquiry" tooldescription="Prepare a project enquiry email to Infyzen Software &amp; IT Solutions with name, email, company, service, and project details.">
                             <div class="form-grid">
                                 <div class="field">
                                     <label for="name">Your name *</label>

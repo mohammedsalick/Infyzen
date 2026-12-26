@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "name": "Infyzen Software & IT Solutions",
+  "description": "Independent digital product studio in Pernambut, Tamil Nadu, India building websites, mobile apps, enterprise ERPs, UI/UX design systems, and cloud/IT support.",
+  "url": "https://infyzen.in/",
+  "contact": {
+    "email": "infyzen.in@gmail.com",
+    "telephone": "+91-9845381450"
+  },
+  "resources": [
+    {
+      "name": "LLM Summary",
+      "url": "https://infyzen.in/llms.txt",
+      "media_type": "text/plain"
+    },
+    {
+      "name": "Full Knowledge Base",
+      "url": "https://infyzen.in/llms-full.txt",
+      "media_type": "text/plain"
+    },
+    {
+      "name": "XML Sitemap",
+      "url": "https://infyzen.in/sitemap.xml",
+      "media_type": "application/xml"
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://infyzen.in/work/",
+      "media_type": "text/html"
+    },
+    {
+      "name": "Services",
+      "url": "https://infyzen.in/services/",
+      "media_type": "text/html"
+    },
+    {
+      "name": "Project Enquiry",
+      "url": "https://infyzen.in/contact/",
+      "media_type": "text/html"
+    }
+  ]
+}
+

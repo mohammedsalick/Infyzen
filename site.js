@@ -111,13 +111,22 @@
   document.body.appendChild(progressWrap);
 
   var header = document.querySelector(".site-header");
+  var cachedMaxScroll = 0;
+  function refreshMaxScroll() {
+    cachedMaxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+  }
   function updateProgress() {
     var y = window.scrollY || window.pageYOffset || 0;
-    var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
-    var p = maxScroll > 0 ? Math.min(1, Math.max(0, y / maxScroll)) : 0;
+    var p = cachedMaxScroll > 0 ? Math.min(1, Math.max(0, y / cachedMaxScroll)) : 0;
     document.documentElement.style.setProperty("--scroll-p", p.toFixed(4));
     if (header) header.classList.toggle("is-scrolled", y > 24);
   }
+  refreshMaxScroll();
+  window.addEventListener("resize", refreshMaxScroll, { passive: true });
+  window.addEventListener("load", function () {
+    refreshMaxScroll();
+    updateProgress();
+  });
   window.addEventListener("scroll", updateProgress, { passive: true });
   updateProgress();
 

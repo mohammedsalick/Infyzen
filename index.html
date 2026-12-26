@@ -18,6 +18,8 @@
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
     <link rel="alternate" type="text/plain" title="LLM Context" href="/llms.txt">
     <link rel="alternate" type="text/plain" title="Full LLM Context" href="/llms-full.txt">
+    <link rel="ard" href="/.well-known/ard.json">
+    <link rel="preload" as="image" href="/Infyzen-Wht.png" fetchpriority="high">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Infyzen">
@@ -39,7 +41,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap"
-        rel="stylesheet">
+        rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet"></noscript>
     <link rel="stylesheet" href="/styles.css">
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
@@ -157,7 +160,7 @@
                 <div class="hero-background" aria-hidden="true">
                     <div class="hero-bg-grid"></div>
                     <div class="hero-bg-glow"></div>
-                    <img src="/Infyzen-Wht.png" alt="" width="1024" height="1024">
+                    <img src="/Infyzen-Wht.png" alt="" width="1024" height="1024" fetchpriority="high" decoding="async">
                 </div>
                 <div class="hero-shade" aria-hidden="true"></div>
                 <div class="hero-content wrap">
@@ -298,7 +301,7 @@
                     <div class="zp-frame zp-frame--center">
                         <span class="pill-badge">Infyzen Studio</span>
                         <h3>Crafted for<br><span class="text-gradient">longevity.</span></h3>
-                        <img src="/Infyzen-Wht.png" alt="Infyzen mark" width="1024" height="1024">
+                        <img src="/Infyzen-Wht.png" alt="Infyzen mark" width="1024" height="1024" loading="lazy" decoding="async">
                     </div>
                 </div>
                 <div class="zp-layer zp-1" data-scale="5">

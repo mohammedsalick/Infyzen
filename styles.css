@@ -1532,7 +1532,7 @@ button:hover .arrow {
 
 .footer-col h3 {
   margin: 0 0 1.25rem;
-  color: var(--muted);
+  color: #a1a1aa;
 }
 
 .footer-col ul {
@@ -1597,7 +1597,7 @@ button:hover .arrow {
   gap: 1rem 2rem;
   border-top: 1px solid var(--line-light);
   padding-block: 1.5rem;
-  color: var(--muted);
+  color: #a1a1aa;
 }
 
 .footer-bottom a:hover {
