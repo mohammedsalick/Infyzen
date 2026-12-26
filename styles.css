@@ -2355,51 +2355,80 @@ button:hover .arrow {
   }
 
   .zp {
-    height: 200vh;
+    height: 210vh;
   }
 
   .zp-frame {
     width: 42vw;
-    height: 17vh;
-    padding: 0.9rem;
+    height: 13vh;
+    padding: 0.75rem 0.85rem;
+    border-radius: 12px;
+  }
+
+  .zp-frame .zp-tag {
+    font-size: 0.65rem;
   }
 
   .zp-frame strong {
-    font-size: 1.05rem;
+    font-size: 0.92rem;
+    line-height: 1.1;
   }
 
   .zp-frame--center {
-    width: 52vw;
-    height: 22vh;
+    width: 48vw;
+    height: 20vh;
+    padding: 1rem;
+  }
+
+  .zp-frame--center .pill-badge {
+    font-size: 0.62rem;
+    padding: 0.25rem 0.6rem;
+  }
+
+  .zp-frame--center h3 {
+    font-size: clamp(1.15rem, 4.5vw, 1.55rem);
   }
 
   .zp-1 .zp-frame {
-    top: -22vh;
-    left: 14vw;
+    width: 42vw;
+    height: 13vh;
+    top: -21vh;
+    left: 23vw;
   }
 
   .zp-2 .zp-frame {
-    top: -8vh;
-    left: -20vw;
+    width: 38vw;
+    height: 12vh;
+    top: -36vh;
+    left: -12vw;
   }
 
   .zp-3 .zp-frame {
-    left: 22vw;
-  }
-
-  .zp-4 .zp-frame {
-    top: 22vh;
+    width: 38vw;
+    height: 12vh;
+    top: 36vh;
     left: 12vw;
   }
 
-  .zp-5 .zp-frame {
+  .zp-4 .zp-frame {
+    width: 42vw;
+    height: 13vh;
     top: 21vh;
-    left: -18vw;
+    left: 23vw;
+  }
+
+  .zp-5 .zp-frame {
+    width: 42vw;
+    height: 13vh;
+    top: 21vh;
+    left: -23vw;
   }
 
   .zp-6 .zp-frame {
-    top: -22vh;
-    left: -18vw;
+    width: 42vw;
+    height: 13vh;
+    top: -21vh;
+    left: -23vw;
   }
 
   .image-accordion {

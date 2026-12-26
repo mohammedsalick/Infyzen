@@ -440,8 +440,14 @@
     /* 4. Zoom Parallax Gallery (.zp 300vh sticky stage, spring-damped 1->4..9) */
     var zpSection = document.getElementById("zoom-parallax");
     if (zpSection) {
+      var isMobileZp = window.innerWidth <= 900;
       gsap.utils.toArray(".zp-layer", zpSection).forEach(function (layer) {
-        var targetScale = parseFloat(layer.getAttribute("data-scale") || "4");
+        var rawScale = parseFloat(layer.getAttribute("data-scale") || "4");
+        var targetScale = isMobileZp
+          ? layer.classList.contains("zp-0")
+            ? 2.2
+            : 2.5 + (rawScale - 4) * 0.22
+          : rawScale;
         gsap.fromTo(
           layer,
           { scale: 1 },
