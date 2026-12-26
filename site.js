@@ -440,29 +440,72 @@
     /* 4. Zoom Parallax Gallery (.zp 300vh sticky stage, spring-damped 1->4..9) */
     var zpSection = document.getElementById("zoom-parallax");
     if (zpSection) {
-      var isMobileZp = window.innerWidth <= 900;
-      gsap.utils.toArray(".zp-layer", zpSection).forEach(function (layer) {
-        var rawScale = parseFloat(layer.getAttribute("data-scale") || "4");
-        var targetScale = isMobileZp
-          ? layer.classList.contains("zp-0")
-            ? 2.2
-            : 2.5 + (rawScale - 4) * 0.22
-          : rawScale;
-        gsap.fromTo(
-          layer,
-          { scale: 1 },
-          {
-            scale: targetScale,
-            ease: "none",
-            scrollTrigger: {
-              trigger: zpSection,
-              start: "top top",
-              end: "bottom bottom",
-              scrub: 0.65
+      var zpLayers = gsap.utils.toArray(".zp-layer", zpSection);
+
+      function buildZpTweens(getScale, scrubVal) {
+        zpLayers.forEach(function (layer) {
+          gsap.fromTo(
+            layer,
+            { scale: 1 },
+            {
+              scale: getScale(layer),
+              ease: "none",
+              scrollTrigger: {
+                trigger: zpSection,
+                start: "top top",
+                end: "bottom bottom",
+                scrub: scrubVal,
+                invalidateOnRefresh: true
+              }
             }
-          }
+          );
+        });
+      }
+
+      if (typeof gsap.matchMedia === "function") {
+        var zpMm = gsap.matchMedia();
+
+        zpMm.add("(min-width: 901px)", function () {
+          buildZpTweens(function (layer) {
+            return parseFloat(layer.getAttribute("data-scale") || "4");
+          }, 0.65);
+        });
+
+        zpMm.add("(min-width: 641px) and (max-width: 900px)", function () {
+          buildZpTweens(function (layer) {
+            if (layer.classList.contains("zp-0")) return 2.1;
+            if (layer.classList.contains("zp-2") || layer.classList.contains("zp-3")) return 2.4;
+            return 2.25;
+          }, 0.45);
+        });
+
+        zpMm.add("(max-width: 640px)", function () {
+          buildZpTweens(function (layer) {
+            if (layer.classList.contains("zp-0")) return 1.8;
+            if (layer.classList.contains("zp-2") || layer.classList.contains("zp-3")) return 2.25;
+            return 2.15;
+          }, 0.35);
+        });
+      } else {
+        var isMobileZp = window.innerWidth <= 640;
+        var isTabletZp = window.innerWidth <= 900;
+        buildZpTweens(
+          function (layer) {
+            if (isMobileZp) {
+              if (layer.classList.contains("zp-0")) return 1.8;
+              if (layer.classList.contains("zp-2") || layer.classList.contains("zp-3")) return 2.25;
+              return 2.15;
+            }
+            if (isTabletZp) {
+              if (layer.classList.contains("zp-0")) return 2.1;
+              if (layer.classList.contains("zp-2") || layer.classList.contains("zp-3")) return 2.4;
+              return 2.25;
+            }
+            return parseFloat(layer.getAttribute("data-scale") || "4");
+          },
+          isMobileZp ? 0.35 : isTabletZp ? 0.45 : 0.65
         );
-      });
+      }
     }
 
     /* 5. Giant Editorial Footer (FooterMotion) */

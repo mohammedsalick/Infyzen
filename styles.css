@@ -2355,80 +2355,128 @@ button:hover .arrow {
   }
 
   .zp {
-    height: 210vh;
+    height: 220vh;
+    height: 220svh;
+  }
+
+  .zp-stage {
+    height: 100vh;
+    height: 100svh;
+  }
+
+  .zp-bg-grid {
+    background-size: 40px 40px;
   }
 
   .zp-frame {
-    width: 42vw;
-    height: 13vh;
-    padding: 0.75rem 0.85rem;
+    width: 41vw;
+    max-width: 210px;
+    height: 11.5vh;
+    height: 11.5svh;
+    min-height: 76px;
+    max-height: 110px;
+    padding: 0.7rem 0.85rem;
     border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(20, 20, 20, 0.08);
   }
 
   .zp-frame .zp-tag {
-    font-size: 0.65rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    opacity: 0.75;
   }
 
   .zp-frame strong {
-    font-size: 0.92rem;
-    line-height: 1.1;
+    font-size: clamp(0.84rem, 3.2vw, 1.05rem);
+    line-height: 1.08;
   }
 
   .zp-frame--center {
-    width: 48vw;
+    width: 52vw;
+    max-width: 280px;
     height: 20vh;
-    padding: 1rem;
+    height: 20svh;
+    min-height: 132px;
+    max-height: 190px;
+    padding: 1rem 1.15rem;
+    border-radius: 14px;
   }
 
   .zp-frame--center .pill-badge {
-    font-size: 0.62rem;
-    padding: 0.25rem 0.6rem;
+    font-size: 0.6rem;
+    padding: 0.24rem 0.58rem;
   }
 
   .zp-frame--center h3 {
-    font-size: clamp(1.15rem, 4.5vw, 1.55rem);
+    font-size: clamp(1.18rem, 4.8vw, 1.65rem);
+    line-height: 1.02;
+  }
+
+  .zp-frame--center img {
+    width: 65%;
+    right: -14%;
+    bottom: -18%;
   }
 
   .zp-1 .zp-frame {
-    width: 42vw;
-    height: 13vh;
-    top: -21vh;
-    left: 23vw;
+    width: 41vw;
+    max-width: 210px;
+    height: 11.5vh;
+    height: 11.5svh;
+    top: -19.5vh;
+    top: -19.5svh;
+    left: 22.5vw;
   }
 
   .zp-2 .zp-frame {
-    width: 38vw;
-    height: 12vh;
-    top: -36vh;
-    left: -12vw;
+    width: 46vw;
+    max-width: 240px;
+    height: 11vh;
+    height: 11svh;
+    top: -34vh;
+    top: -34svh;
+    left: -8vw;
   }
 
   .zp-3 .zp-frame {
-    width: 38vw;
-    height: 12vh;
-    top: 36vh;
-    left: 12vw;
+    width: 46vw;
+    max-width: 240px;
+    height: 11vh;
+    height: 11svh;
+    top: 34vh;
+    top: 34svh;
+    left: 8vw;
   }
 
   .zp-4 .zp-frame {
-    width: 42vw;
-    height: 13vh;
-    top: 21vh;
-    left: 23vw;
+    width: 41vw;
+    max-width: 210px;
+    height: 11.5vh;
+    height: 11.5svh;
+    top: 19.5vh;
+    top: 19.5svh;
+    left: 22.5vw;
   }
 
   .zp-5 .zp-frame {
-    width: 42vw;
-    height: 13vh;
-    top: 21vh;
-    left: -23vw;
+    width: 41vw;
+    max-width: 210px;
+    height: 11.5vh;
+    height: 11.5svh;
+    top: 19.5vh;
+    top: 19.5svh;
+    left: -22.5vw;
   }
 
   .zp-6 .zp-frame {
-    width: 42vw;
-    height: 13vh;
-    top: -21vh;
-    left: -23vw;
+    width: 41vw;
+    max-width: 210px;
+    height: 11.5vh;
+    height: 11.5svh;
+    top: -19.5vh;
+    top: -19.5svh;
+    left: -22.5vw;
   }
 
   .image-accordion {
