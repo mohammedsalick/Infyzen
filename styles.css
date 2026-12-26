@@ -26,6 +26,7 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -36,7 +37,7 @@ body {
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 img,
@@ -1652,7 +1653,7 @@ button:hover .arrow {
   .cards-grid--3 {
     grid-template-columns: 1fr;
   }
-}
+
   .hero-grid,
   .section-head,
   .prose-layout {
@@ -2701,7 +2702,7 @@ button:hover .arrow {
   .cards-grid--3 {
     grid-template-columns: 1fr;
   }
-}
+
   .bento-studio,
   .cards-grid,
   .process-grid {
@@ -2709,16 +2710,111 @@ button:hover .arrow {
   }
 }
 
-@media (max-width: 640px) {
-  .bento-studio,
-  .cards-grid,
-  .process-grid {
+@media (max-width: 900px) {
+  .header-inner {
+    min-height: 64px;
+    gap: 0.75rem;
+  }
+
+  .brand {
+    font-size: 1.05rem;
+  }
+
+  .desktop-nav {
+    display: none;
+  }
+
+  .header-inner > .btn {
+    display: none;
+  }
+
+  .menu-btn {
+    display: inline-flex;
+  }
+
+  .mobile-nav {
+    inset: 65px 0 0;
+  }
+
+  .hero-scroll {
+    height: auto;
+    min-height: auto;
+  }
+
+  .hero-sticky,
+  .hero-sticky.image-hero {
+    position: static;
+    height: auto;
+    min-height: 0;
+    clip-path: none;
+    -webkit-clip-path: none;
+    padding-block: 3.5rem 2.5rem;
+  }
+
+  .contact-grid,
+  .project-grid,
+  .value-grid,
+  .two-col,
+  .service-detail,
+  .prose-layout {
     grid-template-columns: 1fr;
   }
 
-  .bento-card--wide {
+  .toc {
+    position: static;
+  }
+}
+
+@media (max-width: 640px) {
+  .brand-sub {
+    display: none;
+  }
+
+  .hero-copy h1,
+  .page-hero h1 {
+    font-size: clamp(2.15rem, 9vw, 3.2rem);
+    line-height: 1.05;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .bento-studio,
+  .cards-grid,
+  .cards-grid--2,
+  .cards-grid--3,
+  .process-grid,
+  .form-grid,
+  .timeline__row,
+  .contact-item,
+  .stat-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bento-card--wide,
+  .project-card--wide {
     grid-column: span 1;
     grid-row: span 1;
+  }
+
+  .cta-card {
+    border-radius: 24px;
+    padding: 2rem 1.5rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+
+  .footer-wordmark {
+    font-size: clamp(2.4rem, 14vw, 4.5rem);
   }
 }
 
